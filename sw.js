@@ -1,6 +1,6 @@
 'use strict';
-const cacheName='zkix-gushang-shell-53426a73eb3711fcbf';
-const paths=['/','/paper.css','/entry.js','/manifest.webmanifest','/apple-180.png','/icon-192.png','/icon-512.png','/maskable-512.png'].map(p=>'/gushang'+p);
+const cacheName='zkix-gushang-shell-646dd71493d5';
+const paths=['/','/paper.css','/entry-646dd71493d5.js','/manifest.webmanifest','/apple-180.png','/icon-192.png','/icon-512.png','/maskable-512.png'].map(p=>'/gushang'+p);
 self.addEventListener('install',e=>e.waitUntil((async()=>{
  const box=await caches.open(cacheName);
  await box.addAll(paths.map(p=>new Request(p,{cache:'reload'})));
